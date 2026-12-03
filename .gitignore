@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+study_planner.db
+.vscode/
